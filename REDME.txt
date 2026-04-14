@@ -67,3 +67,6 @@ allure serve allure-results
 - Selenium WebDriver - UI автоматизация
 - Requests - API тестирование
 - Allure - генерация отчетов
+
+## Отчёт по ручному тестированию:
+https://danervs.yonote.ru/share/523c571e-f6a8-4585-86d1-9f9a6e774bc6
