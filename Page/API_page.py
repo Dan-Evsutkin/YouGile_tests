@@ -1,6 +1,7 @@
 import requests
 import allure
 import config
+from typing import Dict
 
 @allure.epic("YouGile")
 @allure.feature("API")
